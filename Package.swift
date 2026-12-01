@@ -30,7 +30,7 @@ let binaryTargets: [Target] = binaryRelease.map { release in
 
 let package = Package(
     name: "PVSyncRules",
-    platforms: [.iOS(.v17), .tvOS(.v17), .macOS(.v14)],
+    platforms: [.iOS(.v17), .tvOS(.v17), .macOS(.v14), .visionOS(.v1), .watchOS(.v10)],
     products: [
         .library(name: "PVSyncRules", type: buildFromSource ? libraryType : nil, targets: ["PVSyncRules"])
     ],
